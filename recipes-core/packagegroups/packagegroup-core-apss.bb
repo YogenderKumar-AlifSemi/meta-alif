@@ -8,7 +8,7 @@
 
 SUMMARY = "Minimal boot requirements for the APSS"
 DESCRIPTION = "The set of packages required to boot the APSS"
-PR = "r17"
+PR = "r18"
 
 # Dependencies vary with DISTRO_FEATURES, so this must be set before
 # inherit packagegroup. Otherwise the class snapshots PACKAGE_ARCH as
@@ -114,6 +114,7 @@ cpufrequtils \
 # libcamera ships cam and the rkisp1 IPA.
 ISP_PACKAGES = " \
 libcamera \
+capture \
 v4l-utils \
 media-ctl \
 "
